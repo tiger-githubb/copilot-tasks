@@ -1,35 +1,23 @@
 # Copilot Tasks
 
-A next-generation Markdown-based task manager integrated into VS Code, designed for professional development teams. Seamlessly integrates with GitHub Copilot to revolutionize how developers organize, track, and complete their work.
+Keep your tasks in a plain `todo.md`, and manage them from the VS Code sidebar.
 
-> **🎯 Enterprise Ready**: Built for scale with advanced GitHub integration capabilities and enterprise-grade reliability.
+- **Markdown first.** Standard checkboxes, grouped by heading.
+- **Always in sync.** Edit the file or click in the sidebar.
+- **Works with Copilot.** Break a task into steps, list its requirements or draft a checklist.
 
-## Why Copilot Tasks?
-
-**For Developers:**
-
-- Unifies task management with code development workflow
-- Leverages AI to accelerate task planning and execution
-- Maintains compatibility with existing Markdown-based systems
-- Scales from individual developers to enterprise teams
-
-**For Organizations:**
-
-- Reduces context switching between tools
-- Improves developer productivity metrics
-- Integrates with existing GitHub workflows
-- Provides clear task visibility and progress tracking
+[Install from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=TigerDev.copilot-tasks)
 
 ## Features
 
-### ✅ Core Task Management
+### Core Task Management
 
 - **Markdown-based tasks**: Uses standard checkbox syntax (`- [ ]` and `- [x]`)
 - **Automatic file creation**: Creates `todo.md` at your workspace root if it doesn't exist
 - **Category support**: Organize tasks under headers (## Category Name)
 - **Real-time synchronization**: Changes in the editor automatically reflect in the sidebar and vice versa
 
-### 🌲 Sidebar Interface
+### Sidebar Interface
 
 - **TreeView display**: View all tasks in a dedicated sidebar panel
 - **Category grouping**: Tasks are automatically grouped by their markdown headers
@@ -37,14 +25,14 @@ A next-generation Markdown-based task manager integrated into VS Code, designed 
 - **Click to toggle**: Click any task in the sidebar to mark it as complete/incomplete
 - **Flexible grouping**: Toggle between categorized and flat list views
 
-### 🤖 Advanced Copilot Integration (V1.1)
+### Copilot Integration
 
 - **Complete with Copilot**: Position cursor in `todo.md` with context for Copilot suggestions
 - **Insert Copilot Suggestions**: Generate structured prompts for task breakdowns and planning
 - **Smart prompts**: Choose from predefined suggestion types (breakdowns, requirements, checklists, etc.)
 - **Seamless workflow**: Direct integration with VS Code's Copilot features
 
-### ⚡ Commands & Actions
+### Commands & Actions
 
 - **Open Todo File**: Quickly access your `todo.md` file
 - **Add New Task**: Add tasks via command palette with optional categories
@@ -53,18 +41,9 @@ A next-generation Markdown-based task manager integrated into VS Code, designed 
 - **Force Sync**: Manually synchronize editor and UI if needed
 - **Refresh Tasks**: Reload tasks from file
 
-## 📊 Adoption Metrics
-
-_Ready for enterprise measurement and tracking:_
-
-- **User engagement**: Track active users and feature adoption
-- **Productivity impact**: Measure task completion velocity
-- **GitHub integration**: Monitor sync performance and usage
-- **Team collaboration**: Analyze cross-developer task interactions
-
 ## Getting Started
 
-1. **Install the extension** (when available on marketplace)
+1. **Install the extension** from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=TigerDev.copilot-tasks)
 2. **Open a workspace** in VS Code
 3. **Run command**: `Copilot Tasks: Open Todo File` from the command palette (`Ctrl+Shift+P`)
 4. **Start adding tasks** using the sidebar or by editing the `todo.md` file directly
@@ -106,7 +85,7 @@ Edit your `todo.md` file directly:
 - **Organize**: Add markdown headers to create categories
 - **Sync**: The extension automatically keeps everything in sync
 
-### 🤖 Using Copilot Features
+### Using Copilot Features
 
 #### Complete with Copilot
 
@@ -166,8 +145,4 @@ This project is in active development. Contributions, feedback, and suggestions 
 
 ## License
 
-[MIT License](LICENSE)
-
----
-
-_Built with ❤️ for VS Code and GitHub Copilot users_
+[Apache License 2.0](LICENSE)
